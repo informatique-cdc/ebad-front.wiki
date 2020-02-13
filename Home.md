@@ -12,3 +12,4 @@ Here you can find user guide and technical documentation.
  - Authentication
    - jwt
    - oauth implicit flow
+ - Docker
