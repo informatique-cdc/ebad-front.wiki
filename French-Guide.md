@@ -43,7 +43,20 @@ Vous pouvez consulter l'ensemble des lancements des batchs composants la chaine 
 
 ### 1.4 Planifier une tâche
 Depuis la version 2.4.0, EBAD permet d'ajouter des tâches planifiées.
-Une tâche planifié est le lancement d'un batch standard avec une périodicité défini à l'aide de la syntaxe CRON (voir [générateur de syntaxe cron en ligne](https://www.freeformatter.com/cron-expression-generator-quartz.html)).
+Une tâche planifiée est le lancement d'un batch standard avec une périodicité défini à l'aide de la syntaxe CRON (voir [générateur de syntaxe cron en ligne](https://www.freeformatter.com/cron-expression-generator-quartz.html)).
+
+#### 1.4.1 Ajouter une tâche planifiée
+Afin de créer une tâche planifiée, rendez-vous dans le menu Fonction > Planificateurs.
+Sélectionnez en haut à droite l'application désirée ainsi que l'environnement sur lequel vous souhaitez créer une tâche planifiée.
+Cliquez sur le bouton '+ Ajouter une tâche planifiée', une boite de dialogue s'affiche. Sélectionnez le batch souhaité, d'éventuels paramètres ainsi que l'expression cron.
+Une fois la tâche créée, elle sera exécuter automatiquement en tâche de fond sur EBAD, aucune notification n'est envoyé par EBAD.
+Vous pouvez consulter l'ensemble des lancements du batch dans le menu Fonction > Traces, l'utilisateur étant toujours 'ebad' (voir 1.x 'Consulter les traces')
+
+#### 1.4.2 Supprimer une tâche planifiée
+Afin de supprimer une tâche planifiée, rendez-vous dans le menu Fonction > Planificateurs.
+Une liste avec l'ensemble des tâches planifiées déjà créée s'affiche, cliquez sur le bouton "supprimer" correspondant à la tâche planifiée à supprimer.
+Si la tâche est en cours, elle sera interrompue immédiatement.
+
 
 ## Gestion
 
