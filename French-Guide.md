@@ -1,15 +1,15 @@
 # EBAD - Exécution des Batchs à Distance
 
 EBAD est composé de 3 parties :
-- L'utilisation ou "fonction" : c'est ici que vous allez pouvoir lancer un batch, ajouter une tâche planifiée, récupérer ou déposer des fichiers
-- La gestion : Dans cette section vous pouvez ajouter des environnements (ou serveur), paramétrer des batchs, des dossiers et gérer les habilitations sur vos applications
-- L'administration : Elle permet de gérer l'ensemble des utilisateurs, normes, applications et actualités
+* L'utilisation ou "fonction" : c'est ici que vous allez pouvoir lancer un batch, ajouter une tâche planifiée, récupérer ou déposer des fichiers
+* La gestion : Dans cette section vous pouvez ajouter des environnements (ou serveur), paramétrer des batchs, des dossiers et gérer les habilitations sur vos applications
+* L'administration : Elle permet de gérer l'ensemble des utilisateurs, normes, applications et actualités
 
 ## Utilisation
 ### 1.1 Demander l'accès à une application
 Pour pouvoir lancer un batch ou faire tout autre action, il vous faut être habiliter à une application. Pour cela, il vous suffit de vous rendre dans le menu "Accréditations" et cliquer sur le bouton "+ Nouvelle demande". Une boite de dialogue s'ouvre, commencez à taper les premiers caractères de l'applications pour vous la voir proposer, cliquez-dessus puis sélectionnez les types de droits que vous souhaitez :
-- Droit de gestion
-- Droit d'utilisation
+* Droit de gestion
+* Droit d'utilisation
 Cliquez sur le bouton "envoyer".
 Lorsque cela est fait, un administrateur EBAD ou un gestionnaire de l'application pourra valider votre demande.
 
@@ -21,9 +21,9 @@ Sélectionnez en haut à droite l'application désirée ainsi que l'environnemen
 
 Une liste avec l'ensemble des batchs paramétrés (voir 2.x 'gestion des batchs' pour paramétrer les batchs) s'affiche.
 Vous avez la possibilité de :
-- Modifier la date présente dans le fichier de date (voir 3.x 'normes') en cliquant sur le calendrier en haut à droite
-- lancer un batch avec les paramètres par défaut en cliquant sur le bouton "Lancer"
-- lancer un batch avec des paramètres  en cliquant sur le bouton "Lance avec paramètres"
+* Modifier la date présente dans le fichier de date (voir 3.x 'normes') en cliquant sur le calendrier en haut à droite
+* lancer un batch avec les paramètres par défaut en cliquant sur le bouton "Lancer"
+* lancer un batch avec des paramètres  en cliquant sur le bouton "Lance avec paramètres"
 
 Lorsque vous lancez un batch, une notification apparait pour vous indiquer si le batch est bien lancé et son éventuel retour.
 Vous pouvez consulter l'ensemble des lancements de batchs dans le menu Fonction > Traces (voir 1.x 'Consulter les traces')
@@ -38,8 +38,8 @@ Sélectionnez en haut à droite l'application désirée ainsi que l'environnemen
 
 Une liste avec l'ensemble des chaines paramétrées (voir 2.x 'gestion des batchs' pour paramétrer les batchs) s'affiche.
 Vous avez la possibilité :
-- Modifier la date présente dans le fichier de date (voir 3.x 'normes') en cliquant sur le calendrier en haut à droite
-- lancer un batch avec les paramètres par défaut en cliquant sur le bouton "Lancer"
+* Modifier la date présente dans le fichier de date (voir 3.x 'normes') en cliquant sur le calendrier en haut à droite
+* lancer un batch avec les paramètres par défaut en cliquant sur le bouton "Lancer"
 
 Lorsque vous lancez une chaine, une notification apparait pour vous indiquer si la chaine est bien lancée.
 Vous pouvez consulter l'ensemble des lancements des batchs composants la chaine dans le menu Fonction > Traces (voir 1.x 'Consulter les traces')
@@ -65,6 +65,16 @@ Si la tâche est en cours, elle sera interrompue immédiatement.
 ### 1.5 Envoyer / Récupérer des fichiers
 Pour envoyer et/ou récupérer un fichier, il vous faut avant tout les accès à l'application voulue (voir 1.1 'Demander l'accès à une application')
 Afin d'envoyer et/ou récupérer un fichier, rendez-vous dans le menu Fonction > Fichier.
+Sélectionnez en haut à droite l'application désirée ainsi que l'environnement et enfin le dossier dans lequel vous souhaitez envoyer et/ou récupérer un fichier.
+
+L'affichage du contenu du dossier peut varier en fonction des droits accordé par le gestionnaire EBAD :
+* droit en lecture : Une liste de fichiers est affichée avec la taille en bits et la date de création, vous pouvez télécharger chaque fichier.
+* droit en écriture : elle se distingue en trois parties :
+** la partie supérieur, vous permets de glisser/déposer des fichiers en vue des les envoyer sur le serveur distant
+** la partie de gauche, vous permets de voir les fichiers précédemment glissés/déposés. Ils ne sont pas encore envoyer. Vous pouvez les renommer en cliquant sur le bouton 'renommer', les supprimer pour ne pas les envoyer en cliquant sur le bouton 'supprimer' ou tout envoyer en cliquant sur le bouton bleu 'Envoyer sur le serveur'
+** la partie de droite, vous permet d'avoir les mêmes informations qu'avec le droit lecture.
+
+Si le droit d'exploration est appliqué sur le dossier, vous pouvez naviguer dans les répertoires grâce au bouton 'Parcourir'.
 
 ## Gestion
 
