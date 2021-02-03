@@ -26,7 +26,7 @@ Vous avez la possibilité de :
 * lancer un batch avec des paramètres  en cliquant sur le bouton "Lance avec paramètres"
 
 Lorsque vous lancez un batch, une notification apparait pour vous indiquer si le batch est bien lancé et son éventuel retour.
-Vous pouvez consulter l'ensemble des lancements de batchs dans le menu Fonction > Traces (voir 1.x 'Consulter les traces')
+Vous pouvez consulter l'ensemble des lancements de batchs dans le menu Fonction > Traces (voir 1.6 'Consulter les traces')
 
 ### 1.3 Lancer une chaine
 _Pour lancer une chaine, il vous faut avant tout les accès à l'application voulue (voir 1.1 'Demander l'accès à une application')_
@@ -42,7 +42,7 @@ Vous avez la possibilité :
 * lancer un batch avec les paramètres par défaut en cliquant sur le bouton "Lancer"
 
 Lorsque vous lancez une chaine, une notification apparait pour vous indiquer si la chaine est bien lancée.
-Vous pouvez consulter l'ensemble des lancements des batchs composants la chaine dans le menu Fonction > Traces (voir 1.x 'Consulter les traces')
+Vous pouvez consulter l'ensemble des lancements des batchs composants la chaine dans le menu Fonction > Traces (voir 1.6 'Consulter les traces')
 
 ### 1.4 Planifier une tâche
 _Pour planifier une tâche, il vous faut avant tout les accès à l'application voulue (voir 1.1 'Demander l'accès à une application')_
@@ -55,7 +55,7 @@ Afin de créer une tâche planifiée, rendez-vous dans le menu Fonction > Planif
 Sélectionnez en haut à droite l'application désirée ainsi que l'environnement sur lequel vous souhaitez créer une tâche planifiée.
 Cliquez sur le bouton '+ Ajouter une tâche planifiée', une boite de dialogue s'affiche. Sélectionnez le batch souhaité, d'éventuels paramètres ainsi que l'expression cron.
 Une fois la tâche créée, elle sera exécuter automatiquement en tâche de fond sur EBAD, aucune notification n'est envoyé par EBAD.
-Vous pouvez consulter l'ensemble des lancements du batch dans le menu Fonction > Traces, l'utilisateur étant toujours 'ebad' (voir 1.x 'Consulter les traces')
+Vous pouvez consulter l'ensemble des lancements du batch dans le menu Fonction > Traces, l'utilisateur étant toujours 'ebad' (voir 1.6 'Consulter les traces')
 
 #### 1.4.2 Supprimer une tâche planifiée
 Afin de supprimer une tâche planifiée, rendez-vous dans le menu Fonction > Planificateurs.
@@ -75,6 +75,21 @@ L'affichage du contenu du dossier peut varier en fonction des droits accordé pa
   * la partie de droite, vous permet d'avoir les mêmes informations qu'avec le droit lecture.
 
 Si le droit d'exploration est appliqué sur le dossier, vous pouvez naviguer dans les répertoires grâce au bouton 'Parcourir'.
+
+### 1.6 Consulter les traces
+Pour consulter les traces, il vous faut avant tout les accès à l'application voulue (voir 1.1 'Demander l'accès à une application')
+Afin de consulter les traces des batchs lancés, rendez-vous dans le menu Fonction > Traces.
+Sélectionnez en haut à droite l'application désirée ainsi que l'environnement dans lequel vous souhaitez consulter les traces.
+
+Une liste de traces s'affiche, chaque élément de cette liste est un lancement de batch comportant les informations suivantes :
+- Identifiant technique (id)
+- Nom fonctionnel du batch (batch)
+- La date de traitement (celle contenue dans le fichier de date)
+- Les paramètres éventuels effectif (paramètres)
+- L'identificant de l'utilisateur étant à l'origine du lancement du batch ou 'ebad' si c'est une tâche planifiée (utilisateur)
+- La date de lancement du batch (pour le moment, il s'agit de la date et heure de fin du batch)
+- Le temps d'exécution exprimé en millisecondes
+- Le code de retour du batch, sur UNIX le 0 correspond à un succès (code retour)
 
 ## Gestion
 
