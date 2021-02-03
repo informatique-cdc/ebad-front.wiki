@@ -71,7 +71,7 @@ L'affichage du contenu du dossier peut varier en fonction des droits accordé pa
 * droit en lecture : Une liste de fichiers est affichée avec la taille en bits et la date de création, vous pouvez télécharger chaque fichier.
 * droit en écriture : elle se distingue en trois parties :
   * la partie supérieur, vous permets de glisser/déposer des fichiers en vue des les envoyer sur le serveur distant
-  *la partie de gauche, vous permets de voir les fichiers précédemment glissés/déposés. Ils ne sont pas encore envoyer. Vous pouvez les renommer en cliquant sur le bouton 'renommer', les supprimer pour ne pas les envoyer en cliquant sur le bouton 'supprimer' ou tout envoyer en cliquant sur le bouton bleu 'Envoyer sur le serveur'
+  * la partie de gauche, vous permets de voir les fichiers précédemment glissés/déposés. Ils ne sont pas encore envoyer. Vous pouvez les renommer en cliquant sur le bouton 'renommer', les supprimer pour ne pas les envoyer en cliquant sur le bouton 'supprimer' ou tout envoyer en cliquant sur le bouton bleu 'Envoyer sur le serveur'
   * la partie de droite, vous permet d'avoir les mêmes informations qu'avec le droit lecture.
 
 Si le droit d'exploration est appliqué sur le dossier, vous pouvez naviguer dans les répertoires grâce au bouton 'Parcourir'.
