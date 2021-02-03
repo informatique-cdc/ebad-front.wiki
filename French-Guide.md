@@ -5,7 +5,7 @@ EBAD est composé de 3 parties :
 * La gestion : Dans cette section vous pouvez ajouter des environnements (ou serveur), paramétrer des batchs, des dossiers et gérer les habilitations sur vos applications
 * L'administration : Elle permet de gérer l'ensemble des utilisateurs, normes, applications et actualités
 
-## Utilisation
+## 1 Utilisation
 ### 1.1 Demander l'accès à une application
 Pour pouvoir lancer un batch ou faire tout autre action, il vous faut être habiliter à une application. Pour cela, il vous suffit de vous rendre dans le menu "Accréditations" et cliquer sur le bouton "+ Nouvelle demande". Une boite de dialogue s'ouvre, commencez à taper les premiers caractères de l'applications pour vous la voir proposer, cliquez-dessus puis sélectionnez les types de droits que vous souhaitez :
 * Droit de gestion
@@ -91,6 +91,7 @@ Une liste de traces s'affiche, chaque élément de cette liste est un lancement 
 - Le temps d'exécution exprimé en millisecondes
 - Le code de retour du batch, sur UNIX le 0 correspond à un succès (code retour)
 
-## Gestion
+## 2 Gestion
 
-## Administration
+
+## 3 Administration
