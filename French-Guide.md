@@ -1,0 +1,50 @@
+# EBAD - Exécution des Batchs à Distance
+
+EBAD est composé de 3 parties :
+- L'utilisation ou "fonction" : c'est ici que vous allez pouvoir lancer un batch, ajouter une tâche planifiée, récupérer ou déposer des fichiers
+- La gestion : Dans cette section vous pouvez ajouter des environnements (ou serveur), paramétrer des batchs, des dossiers et gérer les habilitations sur vos applications
+- L'administration : Elle permet de gérer l'ensemble des utilisateurs, normes, applications et actualités
+
+## Utilisation
+### 1.1 Demander l'accès à une application
+Pour pouvoir lancer un batch ou faire tout autre action, il vous faut être habiliter à une application. Pour cela, il vous suffit de vous rendre dans le menu "Accréditations" et cliquer sur le bouton "+ Nouvelle demande". Une boite de dialogue s'ouvre, commencez à taper les premiers caractères de l'applications pour vous la voir proposer, cliquez-dessus puis sélectionnez les types de droits que vous souhaitez :
+- Droit de gestion
+- Droit d'utilisation
+Cliquez sur le bouton "envoyer".
+Lorsque cela est fait, un administrateur EBAD ou un gestionnaire de l'application pourra valider votre demande.
+
+### 1.2 Lancer un batch
+Pour lancer un batch, il vous faut avant tout les accès à l'application voulue (voir 1.1 'Demander l'accès à une application')
+Afin de lancer un batch, rendez-vous dans le menu Fonction > Batchs.
+Sélectionnez en haut à droite l'application désirée ainsi que l'environnement sur lequel vous souhaitez lancer le batch.
+
+Une liste avec l'ensemble des batchs paramétrés (voir 2.x 'gestion des batchs' pour paramétrer les batchs) s'affiche.
+Vous avez la possibilité de :
+- Modifier la date présente dans le fichier de date (voir 3.x 'normes') en cliquant sur le calendrier en haut à droite
+- lancer un batch avec les paramètres par défaut en cliquant sur le bouton "Lancer"
+- lancer un batch avec des paramètres  en cliquant sur le bouton "Lance avec paramètres"
+
+Lorsque vous lancez un batch, une notification apparait pour vous indiquer si le batch est bien lancé et son éventuel retour.
+Vous pouvez consulter l'ensemble des lancements de batchs dans le menu Fonction > Traces (voir 1.x 'Consulter les traces')
+
+### 1.3 Lancer une chaine
+Une chaine est une suite de lancements de batchs. Prenons l'exemple d'un batch A, d'un batch B et d'un batch C. Une chaine pourrait être le lancement du batch A puis du batch C ensuite le batch B et enfin encore le batch A (voir 2.x 'gestion des chaines').
+
+Afin de lancer une chaine de batchs, rendez-vous dans le menu Fonction > Chaines.
+Sélectionnez en haut à droite l'application désirée ainsi que l'environnement sur lequel vous souhaitez lancer la chaine.
+
+Une liste avec l'ensemble des chaines paramétrées (voir 2.x 'gestion des batchs' pour paramétrer les batchs) s'affiche.
+Vous avez la possibilité :
+- Modifier la date présente dans le fichier de date (voir 3.x 'normes') en cliquant sur le calendrier en haut à droite
+- lancer un batch avec les paramètres par défaut en cliquant sur le bouton "Lancer"
+
+Lorsque vous lancez une chaine, une notification apparait pour vous indiquer si la chaine est bien lancée.
+Vous pouvez consulter l'ensemble des lancements des batchs composants la chaine dans le menu Fonction > Traces (voir 1.x 'Consulter les traces')
+
+### 1.4 Planifier une tâche
+Depuis la version 2.4.0, EBAD permet d'ajouter des tâches planifiées.
+Une tâche planifié est le lancement d'un batch standard avec une périodicité défini à l'aide de la syntaxe CRON (voir [générateur de syntaxe cron en ligne](https://www.freeformatter.com/cron-expression-generator-quartz.html)).
+
+## Gestion
+
+## Administration
