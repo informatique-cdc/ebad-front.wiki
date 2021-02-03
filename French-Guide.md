@@ -14,7 +14,8 @@ Cliquez sur le bouton "envoyer".
 Lorsque cela est fait, un administrateur EBAD ou un gestionnaire de l'application pourra valider votre demande.
 
 ### 1.2 Lancer un batch
-Pour lancer un batch, il vous faut avant tout les accès à l'application voulue (voir 1.1 'Demander l'accès à une application')
+_Pour lancer un batch, il vous faut avant tout les accès à l'application voulue (voir 1.1 'Demander l'accès à une application')_
+
 Afin de lancer un batch, rendez-vous dans le menu Fonction > Batchs.
 Sélectionnez en haut à droite l'application désirée ainsi que l'environnement sur lequel vous souhaitez lancer le batch.
 
@@ -28,6 +29,8 @@ Lorsque vous lancez un batch, une notification apparait pour vous indiquer si le
 Vous pouvez consulter l'ensemble des lancements de batchs dans le menu Fonction > Traces (voir 1.x 'Consulter les traces')
 
 ### 1.3 Lancer une chaine
+_Pour lancer une chaine, il vous faut avant tout les accès à l'application voulue (voir 1.1 'Demander l'accès à une application')_
+
 Une chaine est une suite de lancements de batchs. Prenons l'exemple d'un batch A, d'un batch B et d'un batch C. Une chaine pourrait être le lancement du batch A puis du batch C ensuite le batch B et enfin encore le batch A (voir 2.x 'gestion des chaines').
 
 Afin de lancer une chaine de batchs, rendez-vous dans le menu Fonction > Chaines.
@@ -42,6 +45,8 @@ Lorsque vous lancez une chaine, une notification apparait pour vous indiquer si 
 Vous pouvez consulter l'ensemble des lancements des batchs composants la chaine dans le menu Fonction > Traces (voir 1.x 'Consulter les traces')
 
 ### 1.4 Planifier une tâche
+_Pour planifier une tâche, il vous faut avant tout les accès à l'application voulue (voir 1.1 'Demander l'accès à une application')_
+
 Depuis la version 2.4.0, EBAD permet d'ajouter des tâches planifiées.
 Une tâche planifiée est le lancement d'un batch standard avec une périodicité défini à l'aide de la syntaxe CRON (voir [générateur de syntaxe cron en ligne](https://www.freeformatter.com/cron-expression-generator-quartz.html)).
 
@@ -57,6 +62,9 @@ Afin de supprimer une tâche planifiée, rendez-vous dans le menu Fonction > Pla
 Une liste avec l'ensemble des tâches planifiées déjà créée s'affiche, cliquez sur le bouton "supprimer" correspondant à la tâche planifiée à supprimer.
 Si la tâche est en cours, elle sera interrompue immédiatement.
 
+### 1.5 Envoyer / Récupérer des fichiers
+Pour envoyer et/ou récupérer un fichier, il vous faut avant tout les accès à l'application voulue (voir 1.1 'Demander l'accès à une application')
+Afin d'envoyer et/ou récupérer un fichier, rendez-vous dans le menu Fonction > Fichier.
 
 ## Gestion
 
