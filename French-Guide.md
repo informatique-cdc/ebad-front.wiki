@@ -238,6 +238,11 @@ Les actualités sont affichées par ordre décroissant selon la date de créatio
 
 ### 3.5 Administration des paramètres de EBAD
 Afin d'administrer les paramètres de EBAD, rendez-vous dans le menu Administration > Paramètres.
+Les paramètres globaux à EBAD sont disponible sur cet écran, il suffit de cliquer sur 'disable' pour les désactiver et 'enable' pour les activer : 
+- APPLICATION_CREATE_ENABLED : permet à l'administrateur, si activé, de créer manuellement des applications dans EBAD (voir 3.3 'Administration des applications')
+- APPLICATION_IMPORT_ENABLED : permet à l'administrateur, si activé, d'importer des applications dans EBAD via les plugins (voir 3.3 'Administration des applications' et 4.1 'Les plugins')
+- ENVIRONMENT_CREATE_ENABLED : permet à un gestionnaire d'application, si activé, de créer manuellement des environnements dans EBAD (voir 3.3 'Gestion des environnements')
+- ENVIRONMENT_IMPORT_ENABLED : permet à un gestionnaire d'application, si activé, d'importer des environnements dans EBAD via les plugins (voir 3.3 'Gestion des environnements')
 
 ## Autres
 ### 4.1 Les plugins
