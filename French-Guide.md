@@ -246,5 +246,6 @@ Les paramètres globaux à EBAD sont disponible sur cet écran, il suffit de cli
 
 Une rafraichissement du navigateur peut être nécessaire après modification de ces paramètres.
 
-## Autres
+## 4 Autres
 ### 4.1 Les plugins
+EBAD prends en charge les plugins pour importer des applications et des environnements depuis des systèmes externes. La communauté à la possibilité d'en développer des nouveaux et de démarrer EBAD avec ces plugins.
