@@ -141,10 +141,37 @@ Pour se faire cliquez sur le bouton '+ Nouveau Batch', une boite de dialogue s'o
 Un batch qui se retrouve sans environnement sera automatiquement supprimé.
 
 ### 2.4 Gestion des chaines
+Afin de gérer les chaines d'une application, rendez-vous dans le menu Gestion > Chaines.
+Sélectionnez en haut à droite l'application et l'environnement désiré dans lequel vous souhaitez gérer les chaines.
+Contrairement à la gestion des batchs, les chaines ne sont pas partagées entre plusieurs environnements.
 
-### 2.5 Gestion des fichiers
+Une chaine est une suite de batchs sur un environnement (un batch pouvant y être plusieurs fois).
+Pour créer une chaine, il suffit, après avoir sélectionné un environnement, de cliquer sur le bouton '+ Nouvelle Chaine'.
+Une boite de dialogue s'affiche :
+- Nom : champs libre, en général le nom fonctionnel (ex: début de journée)
+- Description : champs libre
+- Batchs : sélectionnez les différents batchs précédemment paramétrés (voir 2.3 'Gestion des batchs'). Vous pouvez les supprimer et les réordonner en glisser/déposer. 
+
+### 2.5 Gestion des répertoires
+Afin de gérer les répertoire d'une application, rendez-vous dans le menu Gestion > Répertoires.
+Sélectionnez en haut à droite l'application et l'environnement désiré dans lequel vous souhaitez gérer les répertoires.
+
+Pour donner la possibilité de consulter, parcourir et envoyer des fichiers (voir 1.5 'Envoyer / Récupérer des fichiers'), il vous faut ajouter un nouveau répertoire dans EBAD en cliquant sur le bouton '+ Nouveau Répertoire'.
+Une boite de dialogue s'affiche :
+- Nom : champs libre, en général le nom du répertoire ou sa fonction
+- Chemin : le chemin relatif du répertoire en fonction du répertoire home de l'environnement (voir 2.2 'Gestion des environnements')
+- Droit en écriture : donne le droit d'envoyer des fichiers sur ce répertoire
+- Droit d'explorer : donne le droit de parcourir les répertoires enfants
 
 ### 2.6 Gestion des nommages
+Les nommages permettent aux utilisateurs de ne pas connaitre les noms techniques des fichiers. Par exemple, si votre batch attends un fichier dans un répertoire avec le nommage MONFICHIER.TXT alors vous (gestionnaire) créez un nommage avec ce pattern qui aura le nom 'Fichier de travail'. L'utilisateur aura alors uniquement à sélectionner le nommage "Fichier de travail" lors de l'envoi du fichier (voir 1.5 'Envoyer / Récupérer des fichiers').
+
+Afin de gérer les nommages d'une application, rendez-vous dans le menu Gestion > Nommages.
+Sélectionnez en haut à droite l'application désirée dans laquelle vous souhaitez gérer les nommages.
+
+Pour créer un nouveau nommage, cliquez sur le bouton '+ Nouveau nommage', une boite de dialogue s'affiche :
+- Nom : champs libre, le nom fonctionnel du nommage (ex: 'Fichier de travail')
+- Pattern : champs libre, c'est le nommage final du fichier. la chaine de caractère '$1' sera remplacer par la date système avec le format JJMMAAAA_HHMM. 
 
 ## 3 Administration
 ### 3.1 Administration des utilisateurs
