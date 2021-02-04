@@ -115,5 +115,14 @@ Il n'y a pas de possibilité d'ajouter directement une personne via ces écrans.
 Afin de gérer les accès d'une applications, rendez-vous dans le menu Gestion > Environnements.
 Sélectionnez en haut à droite l'application désirée dans laquelle vous souhaitez gérer les environnements.
 
+Selon la configuration de EBAD effectuée par l'administrateur, il y a deux actions possibles :
+- '+ Nouvel Environnement' : lorsque vous cliquez sur ce bouton, une boite de dialogue s'ouvre avec différentes informations à fournir :
+  - Nom : champs libre, ce nom apparaitra dans toutes les listes déroulantes 'environnements'
+  - Serveur : adresse IP ou nom de la machine cible
+  - Login : pour le moment non utilisé
+  - Répertoire Home : chemin absolu vers le répertoire contenant votre application (batchs, logs, fichier date, etc), ne pas terminer par un '/'
+  - Préfix : si le nommage de vos shell (.ksh, .sh, .bat, etc) est préfixé par une lettre selon l'environnement, alors elle doit être précisée ici, sinon laisser vide
+  - Norme : sélectionnez la norme voulue, celles-ci sont définies par l'administrateur EBAD
+- '+ Importer les environnements' : lorsque vous cliquez sur ce bouton, cela importe les environnements automatiquement selon le plugin utilisé (voir 4.x 'Les plugins'
 
 ## 3 Administration
