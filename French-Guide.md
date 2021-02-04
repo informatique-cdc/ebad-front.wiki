@@ -214,8 +214,21 @@ Pour créer une norme, il suffit de cliquer sur le bouton '+ Nouvelle Norme', un
 ### 3.3 Administration des applications
 Afin d'administrer les applications de EBAD, rendez-vous dans le menu Administration > Applications.
 
+Selon la configuration de EBAD effectuée par l'administrateur, il y a deux actions possibles :
+- '+ Nouvelle Application' : lorsque vous cliquez sur ce bouton, une boite de dialogue s'ouvre avec différentes informations à fournir :
+  - Code : champs libre, un code représentant l'application sur 3 caractères
+  - Libellé: champs libre, ce nom apparaitra dans toutes les listes déroulantes 'environnements'
+  - Pattern date paramètre : il s'agit du pattern de date (ex: [Générateur de pattern de date](https://www.timeanddate.com/date/pattern.html)) permettant de remplacer les caractère '${DATE_TRAITEMENT}' par la date contenue dans le fichier de date (voir 3.2 'Administration des normes') sous le format indiqué
+  - Pattern date fichier:  il s'agit du pattern de date (ex: [Générateur de pattern de date](https://www.timeanddate.com/date/pattern.html)) permettant de lire et écrire la date dans le fichier de date (voir 3.2 'Administration des normes') sous le format indiqué, via la fonction 'Modification date traitement
+'
+- '+ Importer des applications' : lorsque vous cliquez sur ce bouton, cela importe les application automatiquement selon le plugin utilisé (voir 4.1 'Les plugins')
+
+
 ### 3.4 Administration des actualités
 Afin d'administrer les actualités de EBAD, rendez-vous dans le menu Administration > Actualités.
 
-### 3.5 Administration des paramètres de l'application
+### 3.5 Administration des paramètres de EBAD
 Afin d'administrer les paramètres de EBAD, rendez-vous dans le menu Administration > Paramètres.
+
+## Autres
+### 4.1 Les plugins
