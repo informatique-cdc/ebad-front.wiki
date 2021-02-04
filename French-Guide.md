@@ -192,10 +192,10 @@ Pour créer un nouvel utilisateur cliquer sur le bouton '+ New User'
 #### 3.1.2 Authentification OAUTH2
 Vous trouverez dans cette page la liste complète des utilisateurs, avec la possibilité :
 - Activer/Désactiver un utilisateur en cliquant sur le bouton correspondant ('activated', 'unactivated'). Si un utilisateur est désactivé il ne pourra alors pas se connecter.
-- L'édition de rôles en OAUTH2 n'est pas utiles, ces informations découlent de votre IDP et sera supprimée dans une version future.
-- L'édition d'un utilisateur en OAUTH2 n'est pas utiles, ces informations découlent de votre IDP et sera supprimée dans une version future.
+- ⚠️ L'édition de rôles en OAUTH2 n'est pas utiles, ces informations découlent de votre IDP et sera supprimée dans une version future.
+- ⚠️ L'édition d'un utilisateur en OAUTH2 n'est pas utiles, ces informations découlent de votre IDP et sera supprimée dans une version future.
 
-La création d'un nouvel utilisateur en OAUTH2 n'est pas utiles, ces informations découlent de votre IDP et sera supprimée dans une version future.
+⚠️ La création d'un nouvel utilisateur en OAUTH2 n'est pas utiles, ces informations découlent de votre IDP et sera supprimée dans une version future.
 
 ### 3.2 Administration des applications
 ### 3.3 Administration des normes
