@@ -227,6 +227,15 @@ Selon la configuration de EBAD effectuée par l'administrateur, il y a deux acti
 ### 3.4 Administration des actualités
 Afin d'administrer les actualités de EBAD, rendez-vous dans le menu Administration > Actualités.
 
+Sur la page d'accueil (lorsque l'on est connecté), vous avez la possibilité d'afficher des actualités ou autres contenus. Cela se fait via cette administration.
+
+Pour créer une actualité, cliquer sur le bouton '+ Nouvelle actualité', une boite de dialogue s'affiche : 
+- Titre : Champs libre
+- Contenu : Champs libre, vous pouvez utiliser le wysiwyg pour mettre en forme le contenu de votre actualité.
+- Brouillon? : Si votre actualité est en 'brouillon', elle ne sera alors pas visible sur la page d'accueil
+
+Les actualités sont affichées par ordre décroissant selon la date de création de l'article.
+
 ### 3.5 Administration des paramètres de EBAD
 Afin d'administrer les paramètres de EBAD, rendez-vous dans le menu Administration > Paramètres.
 
