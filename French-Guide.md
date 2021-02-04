@@ -104,7 +104,7 @@ Les notions de bases sont les suivantes :
 - Nommages : Les nommages permettent de renommer facilement (d'après un pattern) un fichier lors de sont envoie sur un serveur
 
 ### 2.1 Gestion des accès
-Afin de gérer les accès d'une applications, rendez-vous dans le menu Gestion > Contrôle d'accès.
+Afin de gérer les accès d'une application, rendez-vous dans le menu Gestion > Contrôle d'accès.
 Sélectionnez en haut à droite l'application désirée dans laquelle vous souhaitez gérer les accès.
 
 Vous avez la liste complète des utilisateurs ayant accès à cette application, vous pouvez modifier les droits d'une personne habilitée. Si une personne n'a plus aucun droit, elle sera alors automatiquement supprimer des personnes habilitées à l'application. Il faudra alors qu'elle redemande une accréditation (voir 1.1 'Demander l'accès à une application').
@@ -112,7 +112,7 @@ Vous avez la liste complète des utilisateurs ayant accès à cette application,
 Il n'y a pas de possibilité d'ajouter directement une personne via ces écrans.
 
 ### 2.2 Gestion des environnements
-Afin de gérer les accès d'une applications, rendez-vous dans le menu Gestion > Environnements.
+Afin de gérer les accès d'une application, rendez-vous dans le menu Gestion > Environnements.
 Sélectionnez en haut à droite l'application désirée dans laquelle vous souhaitez gérer les environnements.
 
 Selon la configuration de EBAD effectuée par l'administrateur, il y a deux actions possibles :
@@ -127,4 +127,28 @@ Selon la configuration de EBAD effectuée par l'administrateur, il y a deux acti
 
 Dans la liste des environnements, vous pouvez éditer ou supprimer un environnement. Si un batch se trouve sans environnement, il sera automatiquement supprimer, ainsi que toutes les traces, fichiers et tâches planifiées associées.
 
+### 2.3 Gestion des batchs
+Afin de gérer les batchs d'une application, rendez-vous dans le menu Gestion > Batchs.
+Sélectionnez en haut à droite l'application désirée dans laquelle vous souhaitez gérer les batchs.
+
+Pour éviter de créer un même batch pour plusieurs environnements, vous avez la possibilité de créer un batch et de l'affecter à plusieurs environnements.
+Pour se faire cliquez sur le bouton '+ Nouveau Batch', une boite de dialogue s'ouvre : 
+- Nom : champs libre, c'est le nom fonctionnel de votre batch
+- Shell : nom du programme à lancer, sans son éventuel préfix (ex: monbatch.sh)
+- Paramètres : se sont les paramètres par défaut du batchs, vous pouvez laisser vide (voir 1.2 'Lancer un batch')
+- Environnements : c'est ici que vous devez indiquer sur quel environnement ce batch est disponible
+
+Un batch qui se retrouve sans environnement sera automatiquement supprimé.
+
+### 2.4 Gestion des chaines
+
+### 2.5 Gestion des fichiers
+
+### 2.6 Gestion des nommages
+
 ## 3 Administration
+### 3.1 Administration des utilisateurs
+### 3.2 Administration des applications
+### 3.3 Administration des normes
+### 3.4 Administration des actualités
+### 3.5 Administration des paramètres de l'application
