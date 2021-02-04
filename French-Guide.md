@@ -1,1 +1,0 @@
-# [DEPLACEE ICI](https://github.com/informatique-cdc/ebad-front/wiki)
