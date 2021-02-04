@@ -1,4 +1,5 @@
 # EBAD - Exécution des Batchs à Distance
+[User Guide - English Version](https://github.com/informatique-cdc/ebad-front/wiki/User-Guide---English)
 
 EBAD est composé de 3 parties :
 * L'utilisation ou "fonction" : c'est ici que vous allez pouvoir lancer un batch, ajouter une tâche planifiée, récupérer ou déposer des fichiers
