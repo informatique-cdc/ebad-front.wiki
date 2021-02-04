@@ -1,5 +1,5 @@
 # EBAD - Remote Batch Execution
-[Guide utilisateur - FrenchVersion](https://github.com/informatique-cdc/ebad-front/wiki/)
+[Guide utilisateur - French Version](https://github.com/informatique-cdc/ebad-front/wiki/)
 
 EBAD is composed of 3 parts:
 * The use or "function": this is where you will be able to launch a batch, add a scheduled task, retrieve or drop files
