@@ -125,4 +125,6 @@ Selon la configuration de EBAD effectuée par l'administrateur, il y a deux acti
   - Norme : sélectionnez la norme voulue, celles-ci sont définies par l'administrateur EBAD
 - '+ Importer les environnements' : lorsque vous cliquez sur ce bouton, cela importe les environnements automatiquement selon le plugin utilisé (voir 4.x 'Les plugins'
 
+Dans la liste des environnements, vous pouvez éditer ou supprimer un environnement. Si un batch se trouve sans environnement, il sera automatiquement supprimer, ainsi que toutes les traces, fichiers et tâches planifiées associées.
+
 ## 3 Administration
