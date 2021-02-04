@@ -179,6 +179,8 @@ Pour créer un nouveau nommage, cliquez sur le bouton '+ Nouveau nommage', une b
 Le rôle d'administrateur est requis pour accéder à ces fonctionnalités.
 
 ### 3.1 Administration des utilisateurs
+Afin d'administrer les utilisateurs de EBAD, rendez-vous dans le menu Administration > Utilisateurs.
+
 #### 3.1.1 Authentification JWT
 Vous trouverez dans cette page la liste complète des utilisateurs, avec la possibilité :
 - Activer/Désactiver un utilisateur en cliquant sur le bouton correspondant ('activated', 'unactivated'). Si un utilisateur est désactivé il ne pourra alors pas se connecter.
@@ -197,7 +199,23 @@ Vous trouverez dans cette page la liste complète des utilisateurs, avec la poss
 
 ⚠️ La création d'un nouvel utilisateur en OAUTH2 n'est pas utiles, ces informations découlent de votre IDP et sera supprimée dans une version future.
 
-### 3.2 Administration des applications
-### 3.3 Administration des normes
+### 3.2 Administration des normes
+Les normes permettent à EBAD de fonctionner correctement. En effet, pour savoir où chercher les batchs, quel interpréteur de commande utiliser ou encore savoir où se trouve le fichier de date pour la Date de Traitement, il faut créer une norme.
+
+Chaque environnement est lié à une norme (voir 2.2 'Gestion des environnements').
+
+Afin d'administrer les normes de EBAD, rendez-vous dans le menu Administration > Normes.
+Pour créer une norme, il suffit de cliquer sur le bouton '+ Nouvelle Norme', une boite de dialogue s'affiche : 
+- Nom : champs libre, nom fonctionnel de la norme (ex: "Norme standard")
+- Interpréteur de commande : permet d'utiliser un interpréteur différent. C'est un pattern, la chaine de caractère '$1' corresponds à la commande à exécuter. Vous pouvez mettre '$1' dans ce champs si vous souhaitez utiliser l'interpréteur par défaut. Vous pouvez indiquer par exemple '/bin/ksh $1' pour utiliser ksh ou encore 'PowerShell.exe -Command ". $1"' pour utiliser PowerShell sous Windows.
+- Dossier shell : chemin relatif au répertoire home des environnements contenant les scripts à exécuter (le champ 'shell' du batch). Ici c'est donc le chemin d'un répertoire.
+- Chemin du fichier date : chemin relatif au répertoire home des environnements. C'est donc le chemin du fichier date qui contiendra la date de traitement.
+
+### 3.3 Administration des applications
+Afin d'administrer les applications de EBAD, rendez-vous dans le menu Administration > Applications.
+
 ### 3.4 Administration des actualités
+Afin d'administrer les actualités de EBAD, rendez-vous dans le menu Administration > Actualités.
+
 ### 3.5 Administration des paramètres de l'application
+Afin d'administrer les paramètres de EBAD, rendez-vous dans le menu Administration > Paramètres.
