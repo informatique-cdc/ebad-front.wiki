@@ -6,6 +6,8 @@ EBAD est composé de 3 parties :
 * L'administration : Elle permet de gérer l'ensemble des utilisateurs, normes, applications et actualités
 
 ## 1 Utilisation
+Le rôle Utilisateur est requis pour ces actions.
+
 ### 1.1 Demander l'accès à une application
 Pour pouvoir lancer un batch ou faire tout autre action, il vous faut être habiliter à une application. Pour cela, il vous suffit de vous rendre dans le menu "Accréditations" et cliquer sur le bouton "+ Nouvelle demande". Une boite de dialogue s'ouvre, commencez à taper les premiers caractères de l'applications pour vous la voir proposer, cliquez-dessus puis sélectionnez les types de droits que vous souhaitez :
 * Droit de gestion
@@ -93,7 +95,7 @@ Une liste de traces s'affiche, chaque élément de cette liste est un lancement 
 
 ## 2 Gestion
 Afin de permettre aux utilisateurs de pouvoir lancer un batch, récupérer un fichier ou encore planifier une tâche, il vous faut paramétrer différents éléments.
-Avant tout, assurez-vous d'être habiliter à l'application voulue, ces applications sont paramétrées par les administrateurs EBAD.
+Avant tout, assurez-vous d'être habiliter à l'application voulue en tant que gestionnaires et d'avoir le rôle utilisateur, ces applications sont paramétrées par les administrateurs EBAD.
 
 Les notions de bases sont les suivantes :
 - Application : Les applications sont les plus fin périmètres de confidentialités. Ils contiennent des environnements
@@ -174,7 +176,27 @@ Pour créer un nouveau nommage, cliquez sur le bouton '+ Nouveau nommage', une b
 - Pattern : champs libre, c'est le nommage final du fichier. la chaine de caractère '$1' sera remplacer par la date système avec le format JJMMAAAA_HHMM. 
 
 ## 3 Administration
+Le rôle d'administrateur est requis pour accéder à ces fonctionnalités.
+
 ### 3.1 Administration des utilisateurs
+#### 3.1.1 Authentification JWT
+Vous trouverez dans cette page la liste complète des utilisateurs, avec la possibilité :
+- Activer/Désactiver un utilisateur en cliquant sur le bouton correspondant ('activated', 'unactivated'). Si un utilisateur est désactivé il ne pourra alors pas se connecter.
+- Editer les rôles d'un utilisateurs en cliquant sur le bouton 'Roles' d'un utilisateur
+  - ROLE_ADMIN : donne accès à l'ensemble de l'administration EBAD
+  - ROLE_USER : donne accès aux fonction d'utilisation et de gestion de EBAD
+- Editer les informations d'un utilisateur en cliquant sur le bouton 'Edit' d'un utilisateur
+
+Pour créer un nouvel utilisateur cliquer sur le bouton '+ New User'
+
+#### 3.1.2 Authentification OAUTH2
+Vous trouverez dans cette page la liste complète des utilisateurs, avec la possibilité :
+- Activer/Désactiver un utilisateur en cliquant sur le bouton correspondant ('activated', 'unactivated'). Si un utilisateur est désactivé il ne pourra alors pas se connecter.
+- L'édition de rôles en OAUTH2 n'est pas utiles, ces informations découlent de votre IDP et sera supprimée dans une version future.
+- L'édition d'un utilisateur en OAUTH2 n'est pas utiles, ces informations découlent de votre IDP et sera supprimée dans une version future.
+
+La création d'un nouvel utilisateur en OAUTH2 n'est pas utiles, ces informations découlent de votre IDP et sera supprimée dans une version future.
+
 ### 3.2 Administration des applications
 ### 3.3 Administration des normes
 ### 3.4 Administration des actualités
