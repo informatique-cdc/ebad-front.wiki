@@ -92,6 +92,28 @@ Une liste de traces s'affiche, chaque élément de cette liste est un lancement 
 - Le code de retour du batch, sur UNIX le 0 correspond à un succès (code retour)
 
 ## 2 Gestion
+Afin de permettre aux utilisateurs de pouvoir lancer un batch, récupérer un fichier ou encore planifier une tâche, il vous faut paramétrer différents éléments.
+Avant tout, assurez-vous d'être habiliter à l'application voulue, ces applications sont paramétrées par les administrateurs EBAD.
+
+Les notions de bases sont les suivantes :
+- Application : Les applications sont les plus fin périmètres de confidentialités. Ils contiennent des environnements
+- Environnement : Les environnements correspondent à des serveurs qui contiennent eux même des batchs, des répertoires, des chaines et des nommages
+- Batchs : Les batchs représentent un programme que vous souhaitez lancer
+- Chaines : Les chaines sont des suites de batchs ordonnancés
+- Répertoires : Les répertoires donnent accès à un répertoire sur un serveur avec des droits de lecture ou lecture/écriture
+- Nommages : Les nommages permettent de renommer facilement (d'après un pattern) un fichier lors de sont envoie sur un serveur
+
+### 2.1 Gestion des accès
+Afin de gérer les accès d'une applications, rendez-vous dans le menu Gestion > Contrôle d'accès.
+Sélectionnez en haut à droite l'application désirée dans laquelle vous souhaitez gérer les accès.
+
+Vous avez la liste complète des utilisateurs ayant accès à cette application, vous pouvez modifier les droits d'une personne habilitée. Si une personne n'a plus aucun droit, elle sera alors automatiquement supprimer des personnes habilitées à l'application. Il faudra alors qu'elle redemande une accréditation (voir 1.1 'Demander l'accès à une application').
+
+Il n'y a pas de possibilité d'ajouter directement une personne via ces écrans.
+
+### 2.2 Gestion des environnements
+Afin de gérer les accès d'une applications, rendez-vous dans le menu Gestion > Environnements.
+Sélectionnez en haut à droite l'application désirée dans laquelle vous souhaitez gérer les environnements.
 
 
 ## 3 Administration
