@@ -46,7 +46,7 @@ Vous avez la possibilité :
 Lorsque vous lancez une chaine, une notification apparait pour vous indiquer si la chaine est bien lancée.
 Vous pouvez consulter l'ensemble des lancements des batchs composants la chaine dans le menu Fonction > Traces (voir 1.6 'Consulter les traces')
 
-### 1.4 Planifier une tâche
+### 1.4 Planifier une tâche 🆕 
 _Pour planifier une tâche, il vous faut avant tout les accès à l'application voulue (voir 1.1 'Demander l'accès à une application')_
 
 Depuis la version 2.4.0, EBAD permet d'ajouter des tâches planifiées.
