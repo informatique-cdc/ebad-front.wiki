@@ -244,5 +244,7 @@ Les paramètres globaux à EBAD sont disponible sur cet écran, il suffit de cli
 - ENVIRONMENT_CREATE_ENABLED : permet à un gestionnaire d'application, si activé, de créer manuellement des environnements dans EBAD (voir 3.3 'Gestion des environnements')
 - ENVIRONMENT_IMPORT_ENABLED : permet à un gestionnaire d'application, si activé, d'importer des environnements dans EBAD via les plugins (voir 3.3 'Gestion des environnements')
 
+Une rafraichissement du navigateur peut être nécessaire après modification de ces paramètres.
+
 ## Autres
 ### 4.1 Les plugins
