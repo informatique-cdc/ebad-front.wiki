@@ -105,6 +105,7 @@ Les notions de bases sont les suivantes :
 - Chaines : Les chaines sont des suites de batchs ordonnancés
 - Répertoires : Les répertoires donnent accès à un répertoire sur un serveur avec des droits de lecture ou lecture/écriture
 - Nommages : Les nommages permettent de renommer facilement (d'après un pattern) un fichier lors de sont envoie sur un serveur
+- Identités : Les identités permettent de configurer des utilisateurs ssh
 
 ### 2.1 Gestion des accès
 Afin de gérer les accès d'une application, rendez-vous dans le menu Gestion > Contrôle d'accès.
@@ -112,9 +113,24 @@ Sélectionnez en haut à droite l'application désirée dans laquelle vous souha
 
 Vous avez la liste complète des utilisateurs ayant accès à cette application, vous pouvez modifier les droits d'une personne habilitée. Si une personne n'a plus aucun droit, elle sera alors automatiquement supprimer des personnes habilitées à l'application. Il faudra alors qu'elle redemande une accréditation (voir 1.1 'Demander l'accès à une application').
 
-Il n'y a pas de possibilité d'ajouter directement une personne via ces écrans.
+### 2.2 Gestion des identités 🆕 
+Afin de gérer les identités SSH d'une application, rendez-vous dans le menu Gestion > identités.
+Sélectionnez en haut à droite l'application désirée dans laquelle vous souhaitez gérer les identités.
 
-### 2.2 Gestion des environnements
+Vous avez la liste des identités disponible pour cette application (attention, celles-ci s'ajoutent aux identités globales configurées par un administrateur qui sont disponibles pour toutes les applications), vous pouvez ajouter, modifier ou supprimer une identité. Attention, toutes les informations des identités sont stockés en clair en base de données pour le moment, cela évoluera dans le future.
+
+Pour créer une identité, il suffit, après avoir sélectionné une application, de cliquer sur le bouton '+ Nouvelle Identié'.
+Une boite de dialogue s'affiche :
+- Nom : champs libre et obligatoire, en général le nom fonctionnel (ex: user unix)
+- Login : champs libre et obligatoire, il s'agit du login permettant de se connecter en SSH à la machine
+- Mot de passe : champs libre et facultatif, il s'agit du mot de passe associé au login, cette méthode est déconseillée et ce mot de passe est stocké en clair dans Ebad pour le moment
+- Clé privée : champs libre et facultatif, il s'agit de la clé privée associée à votre login, la clé est stockée en claire dans Ebad pour le moment
+- Chemin de la clé privée : champs libre et facultatif, il s'agit du chemin vers la clé privée associée à votre login (méthode conseillée)
+- Passe de la clé privée : champs libre et facultatif, il s'agit du mot de passe associé à la clé privée, ce mot de passe est stocké en clair dans Ebad pour le moment
+
+/!\ Lorsqu'un batch est lancé, Ebad utilise d'abord le Login avec le mot de passe, puis la clé privée par chemin et enfin la clé privée "textuelle"
+
+### 2.3 Gestion des environnements
 Afin de gérer les accès d'une application, rendez-vous dans le menu Gestion > Environnements.
 Sélectionnez en haut à droite l'application désirée dans laquelle vous souhaitez gérer les environnements.
 
@@ -122,7 +138,7 @@ Selon la configuration de EBAD effectuée par l'administrateur, il y a deux acti
 - '+ Nouvel Environnement' : lorsque vous cliquez sur ce bouton, une boite de dialogue s'ouvre avec différentes informations à fournir :
   - Nom : champs libre, ce nom apparaitra dans toutes les listes déroulantes 'environnements'
   - Serveur : adresse IP ou nom de la machine cible
-  - Login : pour le moment non utilisé
+  - Identité: l'identité utilisée pour la connexion au serveur (voir 2.2 Gestion des identités et 3.6 Administration des identités)
   - Répertoire Home : chemin absolu vers le répertoire contenant votre application (batchs, logs, fichier date, etc), ne pas terminer par un '/'
   - Préfix : si le nommage de vos shell (.ksh, .sh, .bat, etc) est préfixé par une lettre selon l'environnement, alors elle doit être précisée ici, sinon laisser vide
   - Norme : sélectionnez la norme voulue, celles-ci sont définies par l'administrateur EBAD
@@ -130,7 +146,7 @@ Selon la configuration de EBAD effectuée par l'administrateur, il y a deux acti
 
 Dans la liste des environnements, vous pouvez éditer ou supprimer un environnement. Si un batch se trouve sans environnement, il sera automatiquement supprimer, ainsi que toutes les traces, fichiers et tâches planifiées associées.
 
-### 2.3 Gestion des batchs
+### 2.4 Gestion des batchs
 Afin de gérer les batchs d'une application, rendez-vous dans le menu Gestion > Batchs.
 Sélectionnez en haut à droite l'application désirée dans laquelle vous souhaitez gérer les batchs.
 
@@ -143,7 +159,7 @@ Pour se faire cliquez sur le bouton '+ Nouveau Batch', une boite de dialogue s'o
 
 Un batch qui se retrouve sans environnement sera automatiquement supprimé.
 
-### 2.4 Gestion des chaines
+### 2.5 Gestion des chaines
 Afin de gérer les chaines d'une application, rendez-vous dans le menu Gestion > Chaines.
 Sélectionnez en haut à droite l'application et l'environnement désiré dans lequel vous souhaitez gérer les chaines.
 Contrairement à la gestion des batchs, les chaines ne sont pas partagées entre plusieurs environnements.
@@ -153,16 +169,16 @@ Pour créer une chaine, il suffit, après avoir sélectionné un environnement, 
 Une boite de dialogue s'affiche :
 - Nom : champs libre, en général le nom fonctionnel (ex: début de journée)
 - Description : champs libre
-- Batchs : sélectionnez les différents batchs précédemment paramétrés (voir 2.3 'Gestion des batchs'). Vous pouvez les supprimer et les réordonner en glisser/déposer. 
+- Batchs : sélectionnez les différents batchs précédemment paramétrés (voir 2.4 'Gestion des batchs'). Vous pouvez les supprimer et les réordonner en glisser/déposer. 
 
-### 2.5 Gestion des répertoires
+### 2.6 Gestion des répertoires
 Afin de gérer les répertoire d'une application, rendez-vous dans le menu Gestion > Répertoires.
 Sélectionnez en haut à droite l'application et l'environnement désiré dans lequel vous souhaitez gérer les répertoires.
 
 Pour donner la possibilité de consulter, parcourir et envoyer des fichiers (voir 1.5 'Envoyer / Récupérer des fichiers'), il vous faut ajouter un nouveau répertoire dans EBAD en cliquant sur le bouton '+ Nouveau Répertoire'.
 Une boite de dialogue s'affiche :
 - Nom : champs libre, en général le nom du répertoire ou sa fonction
-- Chemin : le chemin relatif du répertoire en fonction du répertoire home de l'environnement (voir 2.2 'Gestion des environnements')
+- Chemin : le chemin relatif du répertoire en fonction du répertoire home de l'environnement (voir 2.3 'Gestion des environnements')
 - Droit en écriture : donne le droit d'envoyer des fichiers sur ce répertoire
 - Droit d'explorer : donne le droit de parcourir les répertoires enfants
 
@@ -203,7 +219,7 @@ Vous trouverez dans cette page la liste complète des utilisateurs, avec la poss
 ### 3.2 Administration des normes
 Les normes permettent à EBAD de fonctionner correctement. En effet, pour savoir où chercher les batchs, quel interpréteur de commande utiliser ou encore savoir où se trouve le fichier de date pour la Date de Traitement, il faut créer une norme.
 
-Chaque environnement est lié à une norme (voir 2.2 'Gestion des environnements').
+Chaque environnement est lié à une norme (voir 2.3 'Gestion des environnements').
 
 Afin d'administrer les normes de EBAD, rendez-vous dans le menu Administration > Normes.
 Pour créer une norme, il suffit de cliquer sur le bouton '+ Nouvelle Norme', une boite de dialogue s'affiche : 
@@ -246,6 +262,23 @@ Les paramètres globaux à EBAD sont disponible sur cet écran, il suffit de cli
 - ENVIRONMENT_IMPORT_ENABLED : permet à un gestionnaire d'application, si activé, d'importer des environnements dans EBAD via les plugins (voir 3.3 'Gestion des environnements')
 
 Une rafraichissement du navigateur peut être nécessaire après modification de ces paramètres.
+
+### 3.6 Administration des identités
+Afin de gérer les identités SSH globales à toutes les applications disponible dans EBAD, rendez-vous dans le menu Administration > identités.
+
+Vous avez la liste des identités disponible dans EBAD (attention, celles-ci s'ajoutent aux identités de chaque application configurées par un gestionnaire), vous pouvez ajouter, modifier ou supprimer une identité. Attention, toutes les informations des identités sont stockés en clair en base de données pour le moment, cela évoluera dans le future.
+
+Pour créer une identité, il suffit, après avoir sélectionné une application, de cliquer sur le bouton '+ Nouvelle Identié'.
+Une boite de dialogue s'affiche :
+- Nom : champs libre et obligatoire, en général le nom fonctionnel (ex: user unix)
+- Login : champs libre et obligatoire, il s'agit du login permettant de se connecter en SSH à la machine
+- Mot de passe : champs libre et facultatif, il s'agit du mot de passe associé au login, cette méthode est déconseillée et ce mot de passe est stocké en clair dans Ebad pour le moment
+- Clé privée : champs libre et facultatif, il s'agit de la clé privée associée à votre login, la clé est stockée en claire dans Ebad pour le moment
+- Chemin de la clé privée : champs libre et facultatif, il s'agit du chemin vers la clé privée associée à votre login (méthode conseillée)
+- Passe de la clé privée : champs libre et facultatif, il s'agit du mot de passe associé à la clé privée, ce mot de passe est stocké en clair dans Ebad pour le moment
+
+/!\ Lorsqu'un batch est lancé, Ebad utilise d'abord le Login avec le mot de passe, puis la clé privée par chemin et enfin la clé privée "textuelle"
+
 
 ## 4 Autres
 ### 4.1 Les plugins
