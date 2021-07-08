@@ -216,6 +216,7 @@ Vous trouverez dans cette page la liste complète des utilisateurs, avec la poss
 
 ⚠️ La création d'un nouvel utilisateur en OAUTH2 n'est pas utiles, ces informations découlent de votre IDP et sera supprimée dans une version future.
 
+
 ### 3.2 Administration des normes
 Les normes permettent à EBAD de fonctionner correctement. En effet, pour savoir où chercher les batchs, quel interpréteur de commande utiliser ou encore savoir où se trouve le fichier de date pour la Date de Traitement, il faut créer une norme.
 
@@ -283,3 +284,18 @@ Une boite de dialogue s'affiche :
 ## 4 Autres
 ### 4.1 Les plugins
 EBAD prends en charge les plugins pour importer des applications et des environnements depuis des systèmes externes. La communauté à la possibilité d'en développer des nouveaux et de démarrer EBAD avec ces plugins.
+
+### 4.2 Authentification par jeton API 🆕 
+Depuis la version 2.8.0 Ebad permet aux utilisateurs de piloter facilement ses APIs directement en appel Rest (avec par exemple curl, wget, postman, insomnia et tout autre client).
+
+Pour cela, il suffit de générer un token :
+- Cliquer sur votre nom et prénom en haut à droite de l'application EBAD
+- Cliquer sur "Profil"
+- Cliquer sur "Nouveau Jeton"
+- Indiquer un nom à votre jeton
+- Votre jeton est affiché, attention, il n'est pas possible de récupérer à nouveau ce jeton par la suite. Si ce jeton est perdu, il suffit de le supprimer et d'en recréer un nouveau
+
+Un fois que votre jeton est créer vous pouvez passer vos appels rest avec le header "ebad-api-key" (nom du header par défaut, configurable dans votre application.yaml).
+
+Un compte peut posséder plusieurs token.
+Un token n'a pas de durée de vie, mais si celui-ci est supprimé, il sera alors impossible de l'utiliser.
