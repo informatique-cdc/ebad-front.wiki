@@ -261,8 +261,8 @@ Afin d'administrer les paramètres de EBAD, rendez-vous dans le menu Administrat
 Les paramètres globaux à EBAD sont disponible sur cet écran, il suffit de cliquer sur 'disable' pour les désactiver et 'enable' pour les activer : 
 - APPLICATION_CREATE_ENABLED : permet à l'administrateur, si activé, de créer manuellement des applications dans EBAD (voir 3.3 'Administration des applications')
 - APPLICATION_IMPORT_ENABLED : permet à l'administrateur, si activé, d'importer des applications dans EBAD via les plugins (voir 3.3 'Administration des applications' et 4.1 'Les plugins')
-- ENVIRONMENT_CREATE_ENABLED : permet à un gestionnaire d'application, si activé, de créer manuellement des environnements dans EBAD (voir 3.3 'Gestion des environnements')
-- ENVIRONMENT_IMPORT_ENABLED : permet à un gestionnaire d'application, si activé, d'importer des environnements dans EBAD via les plugins (voir 3.3 'Gestion des environnements')
+- ENVIRONMENT_CREATE_ENABLED : permet à un gestionnaire d'application, si activé, de créer manuellement des environnements dans EBAD (voir 2.3 'Gestion des environnements')
+- ENVIRONMENT_IMPORT_ENABLED : permet à un gestionnaire d'application, si activé, d'importer des environnements dans EBAD via les plugins (voir 2.3 'Gestion des environnements')
 - TERMINAL_ENABLED : permet d'activer la fonction terminal disponible ensuite dans la gestion des environnement (voir 2.3 'Gestion des environnements')
 
 Une rafraichissement du navigateur peut être nécessaire après modification de ces paramètres.
