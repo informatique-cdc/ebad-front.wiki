@@ -146,6 +146,8 @@ Selon la configuration de EBAD effectuée par l'administrateur, il y a deux acti
 
 Dans la liste des environnements, vous pouvez éditer ou supprimer un environnement. Si un batch se trouve sans environnement, il sera automatiquement supprimer, ainsi que toutes les traces, fichiers et tâches planifiées associées.
 
+🆕 Si la fonction Terminal est activée (voir 3.5 'Administration des paramètre de EBAD') un bouton supplémentaire est disponible sur chaque ligne d'environnement. Celui-ci vous permet de vous connecter directement sur le serveur cible utilisant l'identité configurée pour cet environnement.
+
 ### 2.4 Gestion des batchs
 Afin de gérer les batchs d'une application, rendez-vous dans le menu Gestion > Batchs.
 Sélectionnez en haut à droite l'application désirée dans laquelle vous souhaitez gérer les batchs.
@@ -261,6 +263,7 @@ Les paramètres globaux à EBAD sont disponible sur cet écran, il suffit de cli
 - APPLICATION_IMPORT_ENABLED : permet à l'administrateur, si activé, d'importer des applications dans EBAD via les plugins (voir 3.3 'Administration des applications' et 4.1 'Les plugins')
 - ENVIRONMENT_CREATE_ENABLED : permet à un gestionnaire d'application, si activé, de créer manuellement des environnements dans EBAD (voir 3.3 'Gestion des environnements')
 - ENVIRONMENT_IMPORT_ENABLED : permet à un gestionnaire d'application, si activé, d'importer des environnements dans EBAD via les plugins (voir 3.3 'Gestion des environnements')
+- TERMINAL_ENABLED : permet d'activer la fonction terminal disponible ensuite dans la gestion des environnement (voir 2.3 'Gestion des environnements')
 
 Une rafraichissement du navigateur peut être nécessaire après modification de ces paramètres.
 
