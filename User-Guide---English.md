@@ -148,6 +148,8 @@ Depending on the configuration of EBAD performed by the administrator, there are
 
 In the list of environments, you can edit or delete an environment. If a batch is found without an environment, it will automatically be deleted, along with all associated traces, files and scheduled tasks.
 
+🆕 If the Terminal function is activated (see 3.5 'Administrating EBAD parameters') an additional button is available on each environment line. This allows you to connect directly to the target server using the identity configured for this environment.
+
 ### 2.4 Batch management
 To manage the batches of an application, go to the Management> Batchs menu.
 Select at the top right the desired application in which you want to manage the batches.
@@ -261,8 +263,9 @@ In order to administer the EBAD parameters, go to the Administration> Parameters
 The global parameters to EBAD are available on this screen, just click on 'disable' to deactivate them and 'enable' to activate them:
 - APPLICATION_CREATE_ENABLED: allows the administrator, if enabled, to manually create applications in EBAD (see 3.3 'Application administration')
 - APPLICATION_IMPORT_ENABLED: allows the administrator, if enabled, to import applications into EBAD via plugins (see 3.3 'Application administration' and 4.1 'Plugins')
-- ENVIRONMENT_CREATE_ENABLED: allows an application manager, if enabled, to manually create environments in EBAD (see 3.3 'Managing environments')
-- ENVIRONMENT_IMPORT_ENABLED: allows an application manager, if enabled, to import environments into EBAD via plugins (see 3.3 'Managing environments')
+- ENVIRONMENT_CREATE_ENABLED: allows an application manager, if enabled, to manually create environments in EBAD (see 2.3 'Managing environments')
+- ENVIRONMENT_IMPORT_ENABLED: allows an application manager, if enabled, to import environments into EBAD via plugins (see 2.3 'Managing environments')
+- TERMINAL_ENABLED : enable the terminal feature in environments management (see 2.3 'Managing environments')
 
 You may need to refresh the browser after changing these settings.
 
